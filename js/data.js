@@ -424,38 +424,38 @@ var timerData = [
     {
         "type": "Event",
         "title": [
-			"【Story Event】Felicia Mitsuki: A Doppel Tale",
-			"『深月フェリシア ドッペル編』"
+			"【Story Event】Fairy Christmas 🧚‍♀️",
+			"『フェアリー・クリスマス 🧚‍♀️』"
         ],
         "image": [
-            "imgs/exedra/story/doppeltale.png"
+            "imgs/exedra/story/fairy-x.png"
         ],
         "column": 0,
         "priority": 3,
         "timers": [
 			{
 				"name": "Event and Medal Missions",
-                "start": "oct 30 2026, 12:00",
-                "end": "Nov 30 2026, 11:59"
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
 			},
         ]
         },
     {
         "type": "Event",
         "title": [
-			"【Story Event】Forever Holloween Night",
-			"『「ハロウィンナイトは永遠に』"
+			"【Story Event】Kazumi☆Magica The Innocent Malice",
+			"『 魔法少女かずみ☆マギカ』"
         ],
         "image": [
-            "imgs/exedra/story/karin00.png"
+            "imgs/exedra/story/kazumi01.png"
         ],
         "column": 0,
         "priority": 3,
         "timers": [
 			{
 				"name": "Part 1 Event and Medal Missions",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
+                "start": "nov 30 2026, 12:00",
+                "end": "dec 31 2026, 23:59",
 			},
 			{
 				"name": "Part 2 Event and Medal Missions",
@@ -485,68 +485,6 @@ var timerData = [
 				"name": "Part 2 Event & Medal Missions",
                 "start": "oct 25 2026, 12:00",
                 "end": "nov 13 2026, 11:59",
-			},
-        ]
-        },
-    {
-        "type": "Event",
-        "title": [
-			"【What-If Story Event】My Friend",
-			"『私の友達／わたしの友達』"
-        ],
-        "image": [
-            "imgs/exedra/story/my-friend.png"
-        ],
-        "column": 0,
-        "priority": 3,
-        "timers": [
-			{
-				"name": "Event, Increased Rewards and Medal Missions",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-			},
-        ]
-        },
-    {
-        "type": "Event",
-        "title": [
-			"【Story Event】Anything for Who I Care About!",
-			"『推し事のために、お仕事を！』"
-        ],
-        "image": [
-            "imgs/exedra/story/sorana.png"
-        ],
-        "column": 0,
-        "priority": 3,
-        "timers": [
-			{
-				"name": "Event and Medal Missions",
-                "start": "oct 8 2026, 12:00",
-                "end": "oct 31 2026, 11:59"
-			},
-        ]
-        },
-    {
-        "type": "Event",
-        "title": [
-			"【Story Event】What-If Story Event",
-			"『近くて遠い場所』"
-        ],
-        "image": [
-            "imgs/exedra/story/so-close.png"
-        ],
-        "column": 0,
-        "priority": 2,
-        "timers": [
-			{
-				"name": "So Close, Yet So Far - Sayaka",
-                "start": "July 31 2026, 12:00",
-                "end": "sept 30 2026, 11:59",
-			},
-			{
-				"name": "Moments to Myself - Mami",
-                "start": "aug 07 2026, 12:00",
-                "end": "sept 30 2026, 11:59",
 			},
         ]
         },
@@ -816,9 +754,9 @@ var timerData = [
 				end: "may 21 2026, 11:59",
 			},
 			{
-				name: "Gold & Silver Medal Shop - November",
-                "start": "Nov 1 2026, 5:00",
-                "end": "Dec 1 2026, 4:59",
+				name: "Gold & Silver Medal Shop - Decemeber",
+                "start": "dec 1 2026, 5:00",
+                "end": "jan 1 2027, 4:59",
 			},
 			{
 				name: "Gold & Silver Medal Shop - October",
@@ -855,9 +793,9 @@ var timerData = [
 				end: "july 19 2026, 23:59",
 			},
 			{
-				name: "Match Medal Shop - November",
-                "start": "Nov 1 2026, 5:00",
-                "end": "Dec 1 2026, 4:59",
+				name: "Match Medal Shop - Decemeber",
+                "start": "dec 1 2026, 5:00",
+                "end": "jan 1 2027, 4:59",
 			},
 			{
 				name: "Match Medal Shop - October",
@@ -879,59 +817,19 @@ var timerData = [
         "priority": 100,
         "timers": [
 			{
-				name: "Halloween Packs - Kyoko Sakura",
-                "start": "nov 6 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
+				name: "Christmas Pack - Nagisa",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
 			},
 			{
-				name: "Halloween Packs - Karin Misono",
-                "start": "Oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
-			},
-			{
-				name: "Training Spree Packs",
-                "start": "Oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
-			},
-			{
-				name: "Sayaka Miki (Anomalia) Celebration Packs",
-                "start": "Oct 16 2026, 12:00",
-                "end": "nov 13 2026, 11:59",
-			},
-			{
-				name: "Homura Akemi Walpurgis Celebration Packs",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-			},
-			{
-				name: "1.5th Anniversary 5★ Selection Packs",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-			},
-			{
-				name: "Training Spree Packs",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
+				name: "Value Pack",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
 			},
 			{
 				name: "Premium Bonus Sale",
-                "start": "July 31 2026, 12:00",
-                "end": "sept 27 2026, 11:59",
-			},
-			{
-				name: "Rebellion Packs - Madoka Kami & Akuma Homura",
-                "start": "aug 13 2026, 22:00",
-                "end": "sept 30 2026, 11:59",
-			},
-			{
-				name: "Madoka Walpurgis Celebration Packs",
-                "start": "aug 28 2026, 22:00",
-                "end": "oct 29 2026, 11:59",
-			},
-            {
-				name: "5★ Kioku Selection Pack",
-                "start": "aug 28 2026, 22:00",
-                "end": "sept 30 2026, 11:59",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 31 2027, 11:59",
 			},
 			{
 				name: "Training Spree Packs",
@@ -953,59 +851,19 @@ var timerData = [
 		priority: 5,
 		timers: [
             {
-				name: "Forever Holloween Night Part 2",
-                "start": "nov 6 2026, 12:00",
-                "end": "dec 1 2026, 11:59",
+				name: "The Innocent Malice Pt I",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 1 2027, 23:59",
 			},
             {
-				name: "Felicia Mitsuki: A Doppel Tale",
-                "start": "oct 30 2026, 12:00",
-                "end": "Nov 30 2026, 11:59"
+				name: "Fairy Christmas 🧚‍♀️",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
 			},
             {
 				name: "Forever Halloween Part 2",
                 "start": "oct 25 2026, 12:00",
                 "end": "nov 14 2026, 11:59",
-			},
-            {
-				name: "Forever Halloween Part 1",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 14 2026, 11:59",
-			},
-        	{
-				name: "Anything for Who I Care About!",
-                "start": "oct 8 2026, 12:00",
-                "end": "nov 1 2026, 11:59"
-			},
-            {
-				name: "My Friend",
-                "start": "sept 27 2026, 21:00",
-                "end": "nov 1 2026, 11:59",
-			},
-        	{
-				name: "Sweet Dreams and Shifting Realities",
-                "start": "aug 28 2026, 22:00",
-                "end": "dec 1 2026, 11:59"
-			},
-            {
-				name: "Rebellion- Nightmare Story",
-                "start": "July 31 2026, 12:00",
-                "end": "oct 1 2026, 11:59",
-			},
-            {
-				name: "Waking Dreamer After Dark",
-                "start": "July 31 2026, 12:00",
-                "end": "sep 1 2026, 11:59"
-			},
-            {
-				name: "Story of Rebellion Redux",
-                "start": "aug 13 2026, 22:00",
-                "end": "oct 1 2026, 11:59",
-			},
-            {
-				name: "Forever Holloween Night Part 1",
-                "start": "oct 30 2026, 12:00",
-                "end": "dec 1 2026, 11:59",
 			},
         	{
 				name: "Main Quest Clear Missions 5★ Medal",
@@ -1013,9 +871,9 @@ var timerData = [
                 "end": "oct 04 2026, 11:59",
 			},
             {
-				name: "Permanent Shop Resets - November",
-                "start": "Nov 1 2026, 5:00",
-                "end": "Dec 1 2026, 4:59",
+				name: "Permanent Shop Resets - Decemeber",
+                "start": "dec 1 2026, 5:00",
+                "end": "jan 1 2027, 4:59",
 			},
             {
 				name: "Permanent Shop Resets - September",
