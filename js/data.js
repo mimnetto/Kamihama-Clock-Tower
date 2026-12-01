@@ -132,7 +132,7 @@ var timerData = [
 	{
         "type": "Event",
         "title": [
-            "Login Bonus",
+            "Login Bonus & Gifts",
 			"『ログインボーナス』"
         ],
         "image": [
@@ -142,24 +142,29 @@ var timerData = [
         "priority": 7,
         "timers": [
             {
+				name: "Season of Thanks 1 Login Bonus",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+            {
+				name: "Season of Thanks 2 Login Bonus",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+            {
+				name: "Season of Thanks Gift 1 - 3k Stones",
+                "start": "nov 27 2026, 22:30",
+                "end": "jan 4 2027, 11:59",
+			},
+            {
+				name: "Season of Thanks Gift 2 - Trading Medal",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+            {
 				name: "Sorana Magica Ch 2 Release",
                 "start": "nov 13 2026, 12:00",
                 "end": "dec 18 2026, 11:59",
-			},
-            {
-				name: "Halloween Login Bonus",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
-			},
-            {
-				name: "Exedraw Special Login Bonus",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 30 2026, 11:59"
-			},
-            {
-				name: "Exedra Quest Release Celebration",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 13 2026, 11:59"
 			},
             {
 				name: "1.5th Anniversary Login Bonus",
@@ -303,6 +308,21 @@ var timerData = [
         "priority": 6,
         "timers": [
         	{
+				name: "Kazumi Magica Bingo",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 1 2027, 23:59",
+			},
+        	{
+				name: "Season of Thanks Bingo 1",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+        	{
+				name: "Season of Thanks Bingo 1",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+        	{
 				name: "Sorana Magica Bingo 1",
                 "start": "nov 13 2026, 12:00",
                 "end": "dec 18 2026, 11:59",
@@ -311,46 +331,6 @@ var timerData = [
 				name: "Sorana Magica Bingo 2",
                 "start": "nov 20 2026, 12:00",
                 "end": "dec 18 2026, 11:59",
-			},
-        	{
-				name: "1.5th Anniversary Bingo Pt. 1",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-			},
-        	{
-				name: "1.5th Anniversary Bingo Pt. 2",
-                "start": "oct 09 2026, 12:00",
-                "end": "oct 31 2026, 11:59",
-			},
-        	{
-				name: "Weekly Bingo 1",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 9 2026, 4:59",
-			},
-        	{
-				name: "Walpurgis Rising Bingo",
-                "start": "sep 27 2026, 21:00",
-                "end": "nov 30 2026, 11:59",
-			},
-        	{
-				name: "Exedra Quest Ch1 PtII ActII Bingo",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 13 2026, 11:59",
-			},
-        	{
-				name: "Weekly Bingo 2",
-                "start": "nov 9 2026, 5:00",
-                "end": "nov 16 2026, 4:59",
-			},
-        	{
-				name: "Weekly Bingo 3",
-                "start": "nov 16 2026, 5:00",
-                "end": "nov 23 2026, 4:59",
-			},
-        	{
-				name: "Weekly Bingo 2",
-                "start": "nov 23 2026, 5:00",
-                "end": "nov 30 2026, 4:59",
 			},
         ]
     },
@@ -752,19 +732,19 @@ var timerData = [
 		priority: 0,
 		timers: [
 			{
-				name: "Graffiti Witch",
-				start: "nov 1 2026, 12:00",
-				end: "nov 8 2026, 23:59",
+				name: "Needle Witch",
+				start: "dec 1 2026, 12:00",
+				end: "dec 8 2026, 23:59",
 			},
 			{
 				name: "Ranking Results Viewability",
-                "start": "nov 9 2026, 00:00",
-                "end": "nov 11 2026, 4:59",
+                "start": "dec 9 2026, 00:00",
+                "end": "dec 11 2026, 4:59",
 			},
 			{
 				name: "Trader",
-                "start": "nov 1 2026, 12:00",
-                "end": "nov 20 2026, 11:59",
+                "start": "dec 1 2026, 12:00",
+                "end": "dec 20 2026, 11:59",
 			},
 		]
 	            },
@@ -781,9 +761,9 @@ var timerData = [
 		priority: 0,
 		timers: [
             {
-				"name": "Greatly Increase Link Raid Rewards",
-                "start": "jan 22 2026, 12:00",
-                "end": "sept 24 2026, 11:59",
+				"name": "Link Raid: Great Hunt!",
+                "start": "dec 18 2026, 12:00",
+                "end": "dec 31 2026, 11:59",
 			},
             {
 				name: "Dessert Witch 🎃",
@@ -827,8 +807,8 @@ var timerData = [
 			},
 			{
 				name: "Chelation Land Ferris Wheel",
-				start: "june 4 2026, 12:00",
-				end: "june 16 2026, 4:59",
+				start: "nov 19 2026, 12:00",
+				end: "dec 3 2026, 11:59",
 			},
             {
 				name: "Spindle Witch",
@@ -1058,34 +1038,19 @@ var timerData = [
 		priority: 3,
 		timers: [
 			{
-				name: "[All Souls' Repose] Kyoko Sakura (Halloween)",
-                "start": "nov 6 2026, 12:00",
-                "end": "dec 1 2026, 11:59",
-			},
-			{
-                name: "[Pumpkin Death Squall] Karin Misono",
-                "start": "oct 30 2026, 12:00",
-                "end": "dec 1 2026, 11:59"
-			},
-			{
-                name: "[Doppel of Agitation] Felicia Mitsuki",
-                "start": "oct 30 2026, 12:00",
-                "end": "dec 1 2026, 11:59"
-			},
-			{
                 name: "Sumire Yoake & Fuka Higure",
                 "start": "oct 30 2026, 12:00",
                 "end": "dec 15 2026, 11:59",
 			},
 			{
-				name: "[Venusta Dissonanza] Sayaka Miki (Anomalia) ",
-                "start": "Oct 16 2026, 12:00",
-                "end": "nov 14 2026, 11:59",
+				name: "[Limiti Esterni] Kazumi ",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 2 2027, 23:59",
 			},
             {
-                name: "2025 Halloween Redux",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 03 2026, 11:59",
+                name: "[Helpers on Parade] Nagisa Momoe",
+             "start": "nov 30 2026, 12:00",
+             "end": "jan 5 2027, 11:59",
             },
             {
                 name: "Exclusive Kioku Redux Wishlist",
@@ -1221,58 +1186,82 @@ var timerData = [
 	{
         "type": "Gacha",
         "title": [
-			"【1st Anni】Up to 150 Draws! One Per Day Free 10-Draw Fate Weave",
+			"Up to 100 Draws! One Per Day Free 10-Draw Fate Weave",
             "『最大150連！1日1回無料10連ガチャ』"
         ],
         "image": [
-            "imgs/exedra/fate/ten-free-anni.png",
+            "imgs/exedra/fate/ten-free.png",
         ],
         "column": 1,
         "priority": 0,
         "timers": [
             {
-                name: "Extended!",
-                "start": "sept 27 2026, 21:00",
-                "end": "nov 30 2026, 11:59",
-                // extraPriority: 1000
+                name: " Exclusive 5★ Christmas Kioku Included",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+                extraPriority: 1000
             }
         ]
     },
-    {
+        {
         "type": "Gacha",
         "title": [
-			"【Exclusive New】[All Souls' Repose] Kyoko Sakura (Halloween)",
-            "『【新★5キオク】佐倉杏子(ハロウィン)』"
+			"【Exclusive New】[Helpers on Parade] Nagisa Momoe",
+            "『【新★5キオク】百江なぎさ(クリスマス)』"
         ],
         "image": [
-            "imgs/exedra/fate/kyoko-hw.png",
+            "imgs/exedra/fate/nagisa-x.png",
         ],
         "column": 1,
         "priority": 10,
         "timers": [
             {
-                name: "Dark Healer",
-                "start": "nov 6 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
+                name: "Forest Buffer",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
             },
         ]
      },
     {
         "type": "Gacha",
         "title": [
-			"【Exclusive New】[Venusta Dissonanza] Sayaka Miki (Anomalia)",
+			"【New Limited】[Limiti Esterni] Kazumi",
             "『【新★5キオク】美樹さやか(アノマリア)♬』"
         ],
         "image": [
-            "imgs/exedra/fate/anomalia.png",
+            "imgs/exedra/fate/kazumi.png",
         ],
         "column": 1,
         "priority": 10,
         "timers": [
             {
-                name: "Void Leader Attacker",
-                "start": "Oct 16 2026, 12:00",
-                "end": "nov 13 2026, 11:59",
+                name: "Includes Key Weave",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 1 2027, 23:59",
+            },
+        ]
+     },
+    {
+        "type": "Gacha",
+        "title": [
+			"【Free Gift】Christmas Kaede Akino & Rena Minami",
+            "『秋野かえで(クリスマス)＆水波レナ(クリスマス)』"
+        ],
+        "image": [
+            "imgs/exedra/fate/gift.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "Early Access 🎁",
+                "start": "nov 30 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+            },
+                        {
+                name: "Missions 🎁",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
             },
         ]
      },
@@ -1390,7 +1379,7 @@ var timerData = [
             "imgs/exedra/fate/lily-candy.png",
         ],
         "column": 1,
-        "priority": 11,
+        "priority": 9,
         "timers": [
             {
                 name: "Void Braker (Estimated end date) ",
