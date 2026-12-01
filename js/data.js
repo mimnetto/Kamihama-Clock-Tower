@@ -778,9 +778,9 @@ var timerData = [
 		priority: 0,
 		timers: [
 			{
-				name: "Season 43",
-				start: "nov 9 2026, 12:00",
-				end: "Nov 22 2026, 23:59",
+				name: "Season 44",
+				start: "nov 23 2026, 12:00",
+				end: "dec 6 2026, 23:59",
 			},
             {
 				name: "Season 38",
