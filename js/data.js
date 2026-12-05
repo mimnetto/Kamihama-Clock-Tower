@@ -307,6 +307,11 @@ var timerData = [
         "column": 0,
         "priority": 6,
         "timers": [
+            {
+                name: "Forest Showcase Bingo",
+                "start": "December 4 2026, 12:00",
+                "end": "Jan 4 2027, 11:59",
+            },
         	{
 				name: "Kazumi Magica Bingo",
                 "start": "nov 30 2026, 12:00",
@@ -318,7 +323,7 @@ var timerData = [
                 "end": "jan 4 2027, 11:59",
 			},
         	{
-				name: "Season of Thanks Bingo 1",
+				name: "Season of Thanks Bingo 2",
                 "start": "dec 9 2026, 12:00",
                 "end": "jan 4 2027, 11:59",
 			},
@@ -365,6 +370,11 @@ var timerData = [
         "column": 0,
         "priority": 3,
         "timers": [
+			{
+				"name": "Score Attack【VS Chelation Land Ferris Wheel】",
+                "start": "dec 5 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
+			},
 			{
 				"name": "Score Attack【VS Ai Chan】",
                 "start": "nov 5 2026, 12:00",
@@ -699,11 +709,6 @@ var timerData = [
 		priority: 0,
 		timers: [
             {
-				"name": "Link Raid: Great Hunt!",
-                "start": "dec 18 2026, 12:00",
-                "end": "dec 31 2026, 11:59",
-			},
-            {
 				name: "Dessert Witch 🎃",
 				start: "oct 22 2026, 12:00",
 				end: "nov 5 2026, 11:59",
@@ -730,8 +735,8 @@ var timerData = [
 			},
             {
 				name: "Kumanoko no Yume",
-				start: "nov 05 2026, 12:00",
-				end: "nov 19 2026, 11:59",
+				start: "dec 03 2026, 12:00",
+				end: "dec 18 2026, 11:59",
 			},
             {
 				name: "Walpurgisnacht Descends",
@@ -752,6 +757,11 @@ var timerData = [
 				name: "Spindle Witch",
 				start: "may 07 2026, 12:00",
 				end: "may 21 2026, 11:59",
+			},
+            {
+				"name": "Link Raid: Great Hunt!",
+                "start": "dec 18 2026, 12:00",
+                "end": "dec 31 2026, 11:59",
 			},
 			{
 				name: "Gold & Silver Medal Shop - Decemeber",
@@ -995,8 +1005,8 @@ var timerData = [
         timers: [
             {
                 name: "Maintenance",
-				start: "aug 24 2026, 14:00",
-				end: "aug 24 2026, 15:29"
+				start: "dec 10 2026, 14:00",
+				end: "dec 10 2026, 14:59"
 				// extraPriority: 100
             }
         ]
@@ -1346,9 +1356,9 @@ var timerData = [
                 "end": "nov 30 2026, 11:59",
             },
             {
-                name: "Free  Attacker Guaranteed Fate Weave",
-                "start": "aug 28 2026, 22:00",
-                "end": "sept 28 2026, 20:59",
+                name: "Forest Showcase",
+                "start": "December 4 2026, 12:00",
+                "end": "Jan 4 2027, 11:59",
             },
             {
                 name: "Week 3 Winter Sayaka x Kyoko",
