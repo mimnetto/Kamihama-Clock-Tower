@@ -142,6 +142,11 @@ var timerData = [
         "priority": 7,
         "timers": [
             {
+                name: "Magia Scratch! Login Claim",
+                "start": "December 9 2026, 12:00",
+                "end": "Jan 1 2027, 23:59",
+            },
+            {
 				name: "Season of Thanks 1 Login Bonus",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 4 2027, 11:59",
@@ -298,8 +303,8 @@ var timerData = [
     	{
         "type": "Event",
         "title": [
-            "Bingo Missions",
-			"『ミニイベント』"
+            "Bingo & Magia Scratch",
+			"『ビンゴ&まどドラスクラッチ』"
         ],
         "image": [
 			"imgs/exedra/other/bingo.png"
@@ -307,6 +312,11 @@ var timerData = [
         "column": 0,
         "priority": 6,
         "timers": [
+            {
+                name: "Magia Scratch!",
+                "start": "December 9 2026, 12:00",
+                "end": "Jan 1 2027, 23:59",
+            },
             {
                 name: "Forest Showcase Bingo",
                 "start": "December 4 2026, 12:00",
@@ -371,9 +381,14 @@ var timerData = [
         "priority": 3,
         "timers": [
 			{
+				"name": "Score Attack【VS Rose Garden Witch 🎅🏻】",
+                "start": "dec 9 2026, 12:00",
+                "end": "dec 23 2026, 11:59",
+			},
+			{
 				"name": "Score Attack【VS Chelation Land Ferris Wheel】",
                 "start": "dec 5 2026, 12:00",
-                "end": "jan 5 2027, 11:59",
+                "end": "jan 8 2027, 11:59",
 			},
 			{
 				"name": "Score Attack【VS Ai Chan】",
@@ -431,6 +446,30 @@ var timerData = [
 			},
         ]
     },
+    {
+        "type": "Event",
+        "title": [
+			"【Story Event】Christmas Market Mayhem",
+			"『クリスマスマーケットは はちゃめちゃ大荒れ大騒ぎ！』"
+        ],
+        "image": [
+            "imgs/exedra/story/xmass-story03.png"
+        ],
+        "column": 0,
+        "priority": 3,
+        "timers": [
+			{
+				"name": "Event and Medal Missions",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+			{
+				"name": "Score Attack【VS Rose Garden Witch 🎅🏻】",
+                "start": "dec 9 2026, 12:00",
+                "end": "dec 23 2026, 11:59",
+			},
+        ]
+        },
     {
         "type": "Event",
         "title": [
@@ -788,19 +827,14 @@ var timerData = [
 		priority: 0,
 		timers: [
 			{
+				name: "Season 45",
+				start: "dec 7 23 2026, 12:00",
+				end: "dec 20 2026, 23:59",
+			},
+			{
 				name: "Season 44",
 				start: "nov 23 2026, 12:00",
 				end: "dec 6 2026, 23:59",
-			},
-            {
-				name: "Season 38",
-				start: "aug 31 2026, 12:00",
-				end: "sept 13 2026, 23:59",
-			},
-			{
-				name: "Season 34",
-				start: "july 06 2026, 12:00",
-				end: "july 19 2026, 23:59",
 			},
 			{
 				name: "Match Medal Shop - Decemeber",
@@ -826,6 +860,11 @@ var timerData = [
         "column": 2,
         "priority": 100,
         "timers": [
+			{
+				name: "Christmas Pack - Kaede & Rena",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
 			{
 				name: "Christmas Pack - Nagisa",
                 "start": "nov 30 2026, 12:00",
@@ -861,6 +900,11 @@ var timerData = [
 		priority: 5,
 		timers: [
             {
+				name: "Christmas Market Mayhem",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
+			},
+            {
 				name: "The Innocent Malice Pt I",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 1 2027, 23:59",
@@ -880,6 +924,11 @@ var timerData = [
                 "start": "aug 28 2026, 22:00",
                 "end": "oct 04 2026, 11:59",
 			},
+            {
+                name: "Magia Scratch! Trader",
+                "start": "December 9 2026, 12:00",
+                "end": "Jan 2 2027, 23:59",
+            },
             {
 				name: "Permanent Shop Resets - Decemeber",
                 "start": "dec 1 2026, 5:00",
@@ -920,40 +969,10 @@ var timerData = [
              "start": "nov 30 2026, 12:00",
              "end": "jan 5 2027, 11:59",
             },
-            {
-                name: "Exclusive Kioku Redux Wishlist",
-                "start": "oct 10 2026, 12:00",
-                "end": "nov 1 2026, 11:59",
-			},
 			{
-                name: "[Metallicized Projectile] Homura Akemi",
-                "start": "sept 27 2026, 21:00",
-                "end": "nov 1 2026, 11:59",
-			},
-            {
-				name: "Sayaka & Mami (Rebellion)",
-                "start": "July 31 2026, 12:00",
-                "end": "oct 1 2026, 11:59",
-			},
-			{
-                name: "Ultimate Madoka & Devil Homura Redux ",
-                "start": "aug 13 2026, 22:00",
-                "end": "oct 1 2026, 11:59"
-			},
-			{
-				name: "[Vinctio☆Magica] Madoka Kaname",
-                "start": "aug 28 2026, 22:00",
-                "end": "oct 30 2026, 11:59"
-			},
-            {
-				name: "5★ Kioku Selection Pack Medals",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-			},
-            {
-				name: "Sweet Delights Kyoko & Mami",
-                "start": "feb 17 2026, 12:00",
-                "end": "mar 19 2026, 11:59",
+                name: "Christmas Kaede & Rena",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
 			},
 		]
 	},
@@ -1071,6 +1090,25 @@ var timerData = [
             }
         ]
     },
+        {
+        "type": "Gacha",
+        "title": [
+			"【Exclusive New】Christmas Kaede & Rena",
+            "『【新★5キオク】かえで(クリスマス)レナ(クリスマス』"
+        ],
+        "image": [
+            "imgs/exedra/fate/rikaede-xm.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "First 20 draws free🎉",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+            },
+        ]
+     },
         {
         "type": "Gacha",
         "title": [
