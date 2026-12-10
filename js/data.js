@@ -1020,12 +1020,12 @@ var timerData = [
 			"imgs/exedra/other/maintenance.png"
 		],
         column: 0,
-        priority: 1,
+        priority: 100,
         timers: [
             {
                 name: "Maintenance",
 				start: "dec 10 2026, 14:00",
-				end: "dec 10 2026, 14:59"
+				end: "dec 10 2026, 15:59"
 				// extraPriority: 100
             }
         ]
