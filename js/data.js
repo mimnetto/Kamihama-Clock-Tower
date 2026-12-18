@@ -142,6 +142,11 @@ var timerData = [
         "priority": 7,
         "timers": [
             {
+				name: "Sorana Magica Ch 3 Release",
+                "start": "dec 15 2026, 12:00",
+                "end": "jan 15 2027, 11:59",
+			},
+            {
                 name: "Magia Scratch! Login Claim",
                 "start": "December 9 2026, 12:00",
                 "end": "Jan 1 2027, 23:59",
@@ -318,6 +323,11 @@ var timerData = [
                 "end": "Jan 1 2027, 23:59",
             },
             {
+				name: "Sorana Magica Ch 3 Bingo",
+                "start": "dec 15 2026, 12:00",
+                "end": "jan 15 2027, 11:59",
+			},
+            {
                 name: "Forest Showcase Bingo",
                 "start": "December 4 2026, 12:00",
                 "end": "Jan 4 2027, 11:59",
@@ -446,6 +456,25 @@ var timerData = [
 			},
         ]
     },
+    {
+        "type": "Event",
+        "title": [
+			"【Story Event】Our Little Trip To Mars",
+			"『ボクとあの子の火星ぶらり旅』"
+        ],
+        "image": [
+            "imgs/exedra/story/mars.png"
+        ],
+        "column": 0,
+        "priority": 3,
+        "timers": [
+			{
+				"name": "Event and Medal Missions",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+        ]
+        },
     {
         "type": "Event",
         "title": [
@@ -798,9 +827,24 @@ var timerData = [
 				end: "may 21 2026, 11:59",
 			},
             {
-				"name": "Link Raid: Great Hunt!",
+				"name": "Link Raid: Great Hunt! Part 1",
                 "start": "dec 18 2026, 12:00",
+                "end": "dec 22 2026, 11:59",
+			},
+            {
+				"name": "Link Raid: Great Hunt! Part 2",
+                "start": "dec 22 2026, 12:00",
+                "end": "dec 26 2026, 11:59",
+			},
+            {
+				"name": "Link Raid: Great Hunt! Part 3",
+                "start": "dec 26 2026, 12:00",
                 "end": "dec 31 2026, 11:59",
+			},
+            {
+				"name": "Link Raid: Great Hunt! Reward Claim (All)",
+                "start": "dec 23 2026, 12:00",
+                "end": "jan 7 2027, 11:59",
 			},
 			{
 				name: "Gold & Silver Medal Shop - Decemeber",
@@ -861,6 +905,11 @@ var timerData = [
         "priority": 100,
         "timers": [
 			{
+				name: "Celebration Packs - Akina",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+			},
+			{
 				name: "Christmas Pack - Kaede & Rena",
                 "start": "dec 9 2026, 12:00",
                 "end": "jan 4 2027, 11:59",
@@ -900,11 +949,6 @@ var timerData = [
 		priority: 5,
 		timers: [
             {
-				name: "Christmas Market Mayhem",
-                "start": "dec 9 2026, 12:00",
-                "end": "jan 5 2027, 11:59",
-			},
-            {
 				name: "The Innocent Malice Pt I",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 1 2027, 23:59",
@@ -915,9 +959,14 @@ var timerData = [
                 "end": "jan 5 2027, 11:59",
 			},
             {
-				name: "Forever Halloween Part 2",
-                "start": "oct 25 2026, 12:00",
-                "end": "nov 14 2026, 11:59",
+				name: "Christmas Market Mayhem",
+                "start": "dec 9 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
+			},
+            {
+				name: "Our Little Trip To Mars",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
 			},
         	{
 				name: "Main Quest Clear Missions 5★ Medal",
@@ -972,6 +1021,16 @@ var timerData = [
 			{
                 name: "Christmas Kaede & Rena",
                 "start": "dec 9 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
+			},
+			{
+                name: "Akina Abiora Azunika",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 5 2027, 11:59",
+			},
+			{
+                name: "2025 Christmas Kioku",
+                "start": "dec 18 2026, 12:00",
                 "end": "jan 5 2027, 11:59",
 			},
 		]
@@ -1093,6 +1152,44 @@ var timerData = [
         {
         "type": "Gacha",
         "title": [
+			"【Free】One More Fate Weave",
+            "『「ワンモアガチャ」】"
+        ],
+        "image": [
+            "imgs/exedra/fate/free-more.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "10 free draws or more daily",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 15 2027, 11:59",
+            },
+        ]
+     },
+        {
+        "type": "Gacha",
+        "title": [
+			"【Exclusive New】Akina Abiora Azunika",
+            "『【新★5キオク】アキナ・アビオラ・アジューニカ』"
+        ],
+        "image": [
+            "imgs/exedra/fate/akina.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "First 30 draws free🎉",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
+            },
+        ]
+     },
+        {
+        "type": "Gacha",
+        "title": [
 			"【Exclusive New】Christmas Kaede & Rena",
             "『【新★5キオク】かえで(クリスマス)レナ(クリスマス』"
         ],
@@ -1144,6 +1241,25 @@ var timerData = [
                 name: "Includes Key Weave",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 1 2027, 23:59",
+            },
+        ]
+     },
+    {
+        "type": "Gacha",
+        "title": [
+			"2025 Christmas Kioku Showcase Fate Weave",
+            "『2025クリスマスキオクフィーチャーガチャ⛄️』"
+        ],
+        "image": [
+            "imgs/exedra/fate/xmass25.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "First 30 draws are free",
+                "start": "dec 18 2026, 12:00",
+                "end": "jan 4 2027, 11:59",
             },
         ]
      },
@@ -1388,11 +1504,6 @@ var timerData = [
         "column": 1,
         "priority": 2,
         "timers": [
-            {
-                name: "One 5★ Kioku Guaranteed Flame Wishlist",
-                "start": "nov 09 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
-            },
             {
                 name: "Forest Showcase",
                 "start": "December 4 2026, 12:00",
