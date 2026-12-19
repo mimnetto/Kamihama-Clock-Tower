@@ -777,6 +777,11 @@ var timerData = [
 		priority: 0,
 		timers: [
             {
+				name: "Box Witch 🎅🏻",
+                start: "dec 18 2026, 12:00",
+                end: "dec 22 2026, 11:59",
+			},
+            {
 				name: "Dessert Witch 🎃",
 				start: "oct 22 2026, 12:00",
 				end: "nov 5 2026, 11:59",
@@ -828,8 +833,8 @@ var timerData = [
 			},
             {
 				"name": "Link Raid: Great Hunt! Part 1",
-                "start": "dec 18 2026, 12:00",
-                "end": "dec 22 2026, 11:59",
+                start: "dec 18 2026, 12:00",
+                end: "dec 22 2026, 11:59",
 			},
             {
 				"name": "Link Raid: Great Hunt! Part 2",
@@ -842,9 +847,9 @@ var timerData = [
                 "end": "dec 31 2026, 11:59",
 			},
             {
-				"name": "Link Raid: Great Hunt! Reward Claim (All)",
-                "start": "dec 23 2026, 12:00",
-                "end": "jan 7 2027, 11:59",
+				name: "Link Raid: Great Hunt! Reward Claim (All)",
+                start: "dec 23 2026, 12:00",
+                end: "jan 7 2027, 11:59",
 			},
 			{
 				name: "Gold & Silver Medal Shop - Decemeber",
