@@ -1517,7 +1517,7 @@ var timerData = [
             {
                 name: "Forest Showcase",
                 "start": "December 4 2026, 12:00",
-                "end": "Jan 4 2027, 11:59",
+                "end": "Jan 4 2026, 11:59",
             },
             {
                 name: "Week 3 Winter Sayaka x Kyoko",
