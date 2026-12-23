@@ -391,9 +391,9 @@ var timerData = [
         "priority": 3,
         "timers": [
              {
-				name: "Tower | Mirror Layers 120-125",
-                "start": "dec 10 2026, 15:59",
-                "end": "dec 21 2026, 11:59",
+				name: "Tower | Mirror Layers 126-130",
+				start: "dec 21 2026, 12:00",
+				end: "jan 19 2027, 11:59",
 			},
 			{
 				"name": "Score Attack【VS Rose Garden Witch 🎅🏻】",
@@ -777,6 +777,11 @@ var timerData = [
 		priority: 0,
 		timers: [
             {
+				name: "Rose Garden Witch🎅🏻",
+                "start": "dec 22 2026, 12:00",
+                "end": "dec 26 2026, 11:59",
+			},
+            {
 				name: "Box Witch 🎅🏻",
                 start: "dec 18 2026, 12:00",
                 end: "dec 22 2026, 11:59",
@@ -797,9 +802,9 @@ var timerData = [
 				end: "sept 10 2026, 11:59",
 			},
             {
-				name: "Uwasa of the Commoner's Horse",
-				start: "sept 24 2026, 12:00",
-				end: "oct 08 2026, 11:59",
+				name: "Uwasa of the Commoner's Horse 🎅🏻",
+                "start": "dec 26 2026, 12:00",
+                "end": "dec 31 2026, 11:59",
 			},
             {
 				name: "Sandbox Witch",
@@ -876,9 +881,9 @@ var timerData = [
 		priority: 0,
 		timers: [
 			{
-				name: "Season 45",
-				start: "dec 7 23 2026, 12:00",
-				end: "dec 20 2026, 23:59",
+				name: "Season 46",
+				start: "dec 21 2026, 12:00",
+				end: "jan 03 2027, 23:59",
 			},
 			{
 				name: "Season 44",
