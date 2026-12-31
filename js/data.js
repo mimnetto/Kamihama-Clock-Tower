@@ -1131,6 +1131,11 @@ var timerData = [
                 "start": "jan 1 2027, 00:00",
                 "end": "feb 1 2027, 11:59",
 			},
+			{
+                name: "[Machine-Gun Fist] Akira",
+                "start": "jan 1 2027, 00:00",
+                "end": "feb 1 2027, 11:59",
+			},
 		]
 	},
 	{
@@ -1275,7 +1280,7 @@ var timerData = [
             "imgs/exedra/fate/free-more.png",
         ],
         "column": 1,
-        "priority": 10,
+        "priority": 9,
         "timers": [
             {
                 name: "10 free draws or more daily",
@@ -1287,7 +1292,7 @@ var timerData = [
     {
         "type": "Gacha",
         "title": [
-			"【New Unlimited】[Machine-Gun Fist] Akrira Shinobu 👊",
+			"【New Unlimited】[Machine-Gun Fist] Akira Shinobu is here!!!👊",
             "『【★5キオク】[巨拳連弾]志伸あきら』"
         ],
         "image": [
@@ -1297,9 +1302,14 @@ var timerData = [
         "priority": 10,
         "timers": [
             {
-                name: "10 Free Draw ",
+                name: "10 Free Draw - 24 Hours Only!",
                 "start": "dec 31 2026, 00:00",
                 "end": "jan 1 2027, 23:59",
+            },
+            {
+                name: "Free and Step-Up",
+                "start": "dec 31 2026, 00:00",
+                "end": "jan 31 2027, 23:59",
             },
         ]
      },
@@ -1332,7 +1342,7 @@ var timerData = [
             "imgs/exedra/fate/rikaede-xm.png",
         ],
         "column": 1,
-        "priority": 10,
+        "priority": 2,
         "timers": [
             {
                 name: "First 20 draws free🎉",
