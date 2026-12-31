@@ -1097,11 +1097,6 @@ var timerData = [
 		priority: 3,
 		timers: [
 			{
-                name: "Sumire Yoake & Fuka Higure",
-                "start": "oct 30 2026, 12:00",
-                "end": "dec 15 2026, 11:59",
-			},
-			{
 				name: "[Limiti Esterni] Kazumi ",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 2 2027, 23:59",
@@ -1125,6 +1120,11 @@ var timerData = [
                 name: "2025 Christmas Kioku",
                 "start": "dec 18 2026, 12:00",
                 "end": "jan 5 2027, 11:59",
+			},
+			{
+                name: "Darc (Final)",
+                "start": "dec 29 2026, 21:30",
+                "end": "feb 1 2027, 11:59",
 			},
 			{
                 name: "New Years Iroha and Homura",
@@ -1468,7 +1468,7 @@ var timerData = [
        	{
         "type": "Gacha",
         "title": [
-			"Special Fate Weaves",
+			"Special Fate Weaves and Reruns",
             "『 スペシャルなガチャ』"
         ],
         "image": [
@@ -1478,9 +1478,9 @@ var timerData = [
         "priority": 2,
         "timers": [
             {
-                name: "Forest Showcase",
-                "start": "December 4 2026, 12:00",
-                "end": "Jan 4 2026, 11:59",
+                name: "Darc (Final)",
+                "start": "dec 29 2026, 21:30",
+                "end": "Jan 31 2027, 11:59",
             },
             {
                 name: "Week 3 Winter Sayaka x Kyoko",
