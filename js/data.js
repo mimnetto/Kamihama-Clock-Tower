@@ -142,6 +142,26 @@ var timerData = [
         "priority": 7,
         "timers": [
             {
+				name: "Magica Stone Gift x6000 claim",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 8 2027, 11:59",
+			},
+            {
+				name: "Magica Stone Gift x3000 claim",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+			},
+            {
+				name: "New Year Greeting fest 2027 Login Bonus",
+                "start": "jan 1 2027, 12:00",
+                "end": "jan 8 2027, 11:59"
+			},
+            {
+				name: "New Year Login Bonus Part 2",
+                "start": "jan 8 2027, 12:00",
+                "end": "jan 31 2027, 11:59"
+			},
+            {
 				name: "Sorana Magica Ch 3 Release",
                 "start": "dec 15 2026, 12:00",
                 "end": "jan 15 2027, 11:59",
@@ -170,21 +190,6 @@ var timerData = [
 				name: "Season of Thanks Gift 2 - Trading Medal",
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 4 2027, 11:59",
-			},
-            {
-				name: "Sorana Magica Ch 2 Release",
-                "start": "nov 13 2026, 12:00",
-                "end": "dec 18 2026, 11:59",
-			},
-            {
-				name: "1.5th Anniversary Login Bonus",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59"
-			},
-            {
-				name: "1.5th Anniversary Gift Claim Period",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59"
 			},
             {
 				name: "Walpurgisnacht Rising feat. 5★ Limited Madoka",
@@ -231,13 +236,13 @@ var timerData = [
         "timers": [
             {
 				name: "Ticket Acquisition",
-                "start": "sept 10 2026, 12:00",
-                "end": "oct 15 2026, 11:59"
+                "start": "dec 24 2026, 12:00",
+                "end": "jan 14 2027, 11:59"
 			},
             {
 				name: "Draw Period",
-                "start": "oct 15 2026, 12:00",
-                "end": "oct 16 2026, 11:59"
+                "start": "jan 14 2027, 12:00",
+                "end": "jan 15 2027, 11:59"
 			},
             {
 				name: "Live Stream",
@@ -246,13 +251,13 @@ var timerData = [
 			},
             {
 				name: "Prize Claim Period",
-                "start": "oct 16 2026, 12:00",
-                "end": "oct 22 2026, 11:59"
+                "start": "jan 15 2027, 12:00",
+                "end": "jan 21 2027, 11:59"
 			},
             {
 				name: "Special Login Bonus",
-                "start": "oct 16 2026, 12:00",
-                "end": "nov 30 2026, 11:59"
+                "start": "jan 15 2027, 12:00",
+                "end": "jan 28 2027, 11:59"
 			},
             {
 				name: "Trader",
@@ -317,6 +322,16 @@ var timerData = [
         "column": 0,
         "priority": 6,
         "timers": [
+            {
+                name: "Magia Scratch! New Years 🎉",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+            },
+            {
+                name: "Magia Scratch! New Years 🎉 Part 2",
+                "start": "jan 8 2027, 12:00",
+                "end": "jan 31 2027, 11:59"
+            },
             {
                 name: "Magia Scratch!",
                 "start": "December 9 2026, 12:00",
@@ -456,6 +471,63 @@ var timerData = [
 			},
         ]
     },
+    {
+        "type": "Event",
+        "title": [
+			"【Story Event】Medetagahara New Year Games of Life & Death",
+			"『めでたがはらで初詣 ～正月遊びは命がけ!?～』"
+        ],
+        "image": [
+            "imgs/exedra/story/ny-gay.png"
+        ],
+        "column": 0,
+        "priority": 3,
+        "timers": [
+			{
+				"name": "Event and Medal Missions",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+			},
+        ]
+        },
+    {
+        "type": "Event",
+        "title": [
+			"【Story Event】Wishes on the Wind",
+			"『想いを乗せる凧 ～願わくば安寧を～』"
+        ],
+        "image": [
+            "imgs/exedra/story/ny-iro.png"
+        ],
+        "column": 0,
+        "priority": 3,
+        "timers": [
+			{
+				"name": "Event and Medal Missions",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+			},
+        ]
+        },
+    {
+        "type": "Event",
+        "title": [
+			"【Story Event】Troubleshooter Secret to Hide",
+			"『トラブルシューターは秘密を隠したい』"
+        ],
+        "image": [
+            "imgs/exedra/story/akira.png"
+        ],
+        "column": 0,
+        "priority": 3,
+        "timers": [
+			{
+				"name": "Event and Medal Missions",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+			},
+        ]
+        },
     {
         "type": "Event",
         "title": [
@@ -777,6 +849,11 @@ var timerData = [
 		priority: 0,
 		timers: [
             {
+				name: "Chairperson Witch 🎍",
+                start: "dec 31 2027, 12:00",
+                end: "jan 14 2027, 11:59",
+			},
+            {
 				name: "Rose Garden Witch🎅🏻",
                 "start": "dec 22 2026, 12:00",
                 "end": "dec 26 2026, 11:59",
@@ -857,14 +934,9 @@ var timerData = [
                 end: "jan 7 2027, 11:59",
 			},
 			{
-				name: "Gold & Silver Medal Shop - Decemeber",
-                "start": "dec 1 2026, 5:00",
-                "end": "jan 1 2027, 4:59",
-			},
-			{
-				name: "Gold & Silver Medal Shop - October",
-                "start": "oct 1 2026, 5:00",
-                "end": "nov 1 2026, 4:59",
+				name: "Gold & Silver Medal Shop - January",
+                "start": "jan 1 2027, 5:00",
+                "end": "feb 1 2027, 4:59",
 			},
 		]
 	},
@@ -891,14 +963,9 @@ var timerData = [
 				end: "dec 6 2026, 23:59",
 			},
 			{
-				name: "Match Medal Shop - Decemeber",
-                "start": "dec 1 2026, 5:00",
-                "end": "jan 1 2027, 4:59",
-			},
-			{
-				name: "Match Medal Shop - October",
-                "start": "oct 1 2026, 5:00",
-                "end": "nov 1 2026, 4:59",
+				name: "Match Medal Shop - January",
+                "start": "jan 1 2027, 5:00",
+                "end": "feb 1 2027, 4:59",
 			},
 		]
 	},
@@ -914,6 +981,16 @@ var timerData = [
         "column": 2,
         "priority": 100,
         "timers": [
+			{
+				name: "Lucky Bags! 🎊 ",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 12 2027, 11:59",
+			},
+			{
+				name: "New Year Packs - Homura & Iroha",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+			},
 			{
 				name: "Celebration Packs - Akina",
                 "start": "dec 18 2026, 12:00",
@@ -939,11 +1016,6 @@ var timerData = [
                 "start": "nov 30 2026, 12:00",
                 "end": "jan 31 2027, 11:59",
 			},
-			{
-				name: "Training Spree Packs",
-                "start": "aug 28 2026, 22:00",
-                "end": "sept 30 2026, 11:59",
-			},
         ]
     },
 	{
@@ -958,6 +1030,17 @@ var timerData = [
 		column: 2,
 		priority: 5,
 		timers: [
+
+            {
+				name: "Troubleshooter Secret to Hide",
+                "start": "jan 1 2027, 00:00",
+                "end": "feb 1 2027, 11:59",
+			},
+            {
+				name: "Medetagahara New Year",
+                "start": "jan 1 2027, 00:00",
+                "end": "feb 1 2027, 11:59",
+			},
             {
 				name: "The Innocent Malice Pt I",
                 "start": "nov 30 2026, 12:00",
@@ -1043,6 +1126,11 @@ var timerData = [
                 "start": "dec 18 2026, 12:00",
                 "end": "jan 5 2027, 11:59",
 			},
+			{
+                name: "New Years Iroha and Homura",
+                "start": "jan 1 2027, 00:00",
+                "end": "feb 1 2027, 11:59",
+			},
 		]
 	},
 	{
@@ -1102,40 +1190,58 @@ var timerData = [
     		{
         "type": "Gacha",
         "title": [
-			"【FREE】Felicia Mitsuki (Doppel) 10-Draw",
-            "『マギアガチャ10連1回無料』"
+			"【New Limited】Homura Akemi (Kimono)",
+            "『新限定★5 暁美ほむら(晴着)』"
         ],
         "image": [
-            "imgs/exedra/gacha00/free-24.png",
+            "imgs/exedra/fate/ny-homu.png",
         ],
         "column": 1,
         "priority": 21,
         "timers": [
             {
-                name: "24 Hours Only!🪄",
-                "start": "oct 31 2026, 12:00",
-                "end": "nov 1 2026, 11:59",
-                extraPriority: 1000
+                name: "First 10 Pulls Free!🪄",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+            },
+        ]
+    },
+    		{
+        "type": "Gacha",
+        "title": [
+			"【New Limited】Iroha Tamaki (Shrine Maiden)",
+            "『新限定★5 環いろは(巫女)』"
+        ],
+        "image": [
+            "imgs/exedra/fate/ny-iro.png",
+        ],
+        "column": 1,
+        "priority": 21,
+        "timers": [
+            {
+                name: "First 10 Pulls Free!🪄",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
             },
         ]
     },
 		{
         "type": "Gacha",
         "title": [
-			"【FREE】One Per Day Free Fate Weave",
+			"【FREE】One Per Day Free 10-Draw Fate Weave",
             "『1日1回無料ガチャ』"
         ],
         "image": [
             "imgs/exedra/feat/free.png",
         ],
         "column": 1,
-        "priority": 3,
+        "priority": 25,
         "timers": [
             {
-                name: "5★ draw rate 50% for Step 5 on each cycle",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59",
-                // extraPriority: 100
+                name: "Up to 100 Draws",
+                "start": "jan 1 2027, 00:00",
+                "end": "jan 31 2027, 11:59",
+                 extraPriority: 100
             },
         ]
     },
@@ -1175,6 +1281,25 @@ var timerData = [
                 name: "10 free draws or more daily",
                 "start": "dec 18 2026, 12:00",
                 "end": "jan 15 2027, 11:59",
+            },
+        ]
+     },
+    {
+        "type": "Gacha",
+        "title": [
+			"【New Unlimited】[Machine-Gun Fist] Akrira Shinobu 👊",
+            "『【★5キオク】[巨拳連弾]志伸あきら』"
+        ],
+        "image": [
+            "imgs/exedra/fate/akira.png",
+        ],
+        "column": 1,
+        "priority": 10,
+        "timers": [
+            {
+                name: "10 Free Draw ",
+                "start": "dec 31 2026, 00:00",
+                "end": "jan 1 2027, 23:59",
             },
         ]
      },
@@ -1238,7 +1363,7 @@ var timerData = [
     {
         "type": "Gacha",
         "title": [
-			"【New Limited】[Limiti Esterni] Kazumi",
+			"【New Unlimited】[Limiti Esterni] Kazumi",
             "『【新★5キオク】美樹さやか(アノマリア)♬』"
         ],
         "image": [
@@ -1297,130 +1422,6 @@ var timerData = [
             },
         ]
      },
-    {
-        "type": "Gacha",
-        "title": [
-			"【Exclusive Redux】Sumire Yoake & Fuka Higure",
-            "『【限定★5 】夜明すみれ＆日暮ふうか』"
-        ],
-        "image": [
-            "imgs/exedra/feat/sumika.png",
-        ],
-        "column": 1,
-        "priority": 5,
-        "timers": [
-            {
-                name: "",
-                "start": "oct 30 2026, 12:00",
-                "end": "dec 14 2026, 11:59",
-            },
-            {
-                name: "Paid Step Up",
-                "start": "June 29 2026, 12:00",
-                "end": "July 31 2026, 11:59",
-            },
-        ]
-     },
-         	{
-        "type": "Gacha",
-        "title": [
-			"【Limited New】[Metallicized Projectile] Homura Akemi (Walpurg Rising)",
-            "『新★5キオク暁美ほむら(ワルプルギスの廻天)』"
-        ],
-        "image": [
-            "imgs/exedra/fate/homu-walp.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "Flame Atacker",
-                "start": "sept 27 2026, 21:00",
-                "end": "oct 31 2026, 11:59",
-            //    extraPriority: 1000
-            }
-        ]
-    },
-         	{
-        "type": "Gacha",
-        "title": [
-			"【Limited New】[Pumpkin Death Squall] Karin Misono",
-            "『[パンプキン・デススコール]御園かりん 』"
-        ],
-        "image": [
-            "imgs/exedra/feat/karin.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "Flame Debuffer",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59"
-            //    extraPriority: 1000
-            }
-        ]
-    },
-         	{
-        "type": "Gacha",
-        "title": [
-			"【Unlimited New】[Doppel of Agitation] Felicia Mitsuki",
-            "『[攪拌のドッペル]深月フェリシア』"
-        ],
-        "image": [
-            "imgs/exedra/feat/fa-doppel.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "Dark Breaker",
-                "start": "oct 30 2026, 12:00",
-                "end": "nov 30 2026, 11:59"
-            //    extraPriority: 1000
-            }
-        ]
-    },
-         	{
-        "type": "Gacha",
-        "title": [
-			"【Limited New】[Vinctio☆Magica] Madoka Kaname (Walpurg Rising)",
-            "『新★5キオク鹿目まどか(ワルプルギスの廻天)』"
-        ],
-        "image": [
-            "imgs/exedra/fate/mado-walp.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "Light Debuffer",
-                "start": "aug 28 2026, 22:00",
-                "end": "oct 29 2026, 11:59",
-            //    extraPriority: 1000
-            }
-        ]
-    },
-         	{
-        "type": "Gacha",
-        "title": [
-			"【Exclusive New】[Overdrive Impulse] Lilly Candy",
-            "『[オーバードライブ・インパルス]リリー・キャンディー』"
-        ],
-        "image": [
-            "imgs/exedra/fate/lily-candy.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "Void Braker (Estimated end date) ",
-                "start": "nov 16 2026, 12:00",
-                "end": "dec 18 2026, 11:59",
-            //    extraPriority: 1000
-            }
-        ]
-    },
             	{
         "type": "Gacha",
         "title": [
@@ -1437,44 +1438,6 @@ var timerData = [
                 name: "Featuring Ultimate Madoka & Devil Homura ",
                 "start": "aug 13 2026, 22:00",
                 "end": "sept 30 2026, 11:59"
-            },
-        ]
-    },
-    {
-        "type": "Gacha",
-        "title": [
-			"【Exclusive】Ultimate Madoka & Devil Homura Redux",
-            "『アルティメットまどか・悪魔ほむら』"
-        ],
-        "image": [
-            "imgs/exedra/fate/mado-homu-kami.png",
-        ],
-        "column": 1,
-        "priority": 9,
-        "timers": [
-            {
-                name: "First 30 Pulls Free!",
-                "start": "aug 13 2026, 22:00",
-                "end": "sept 30 2026, 11:59"
-            },
-        ]
-    },
-            {
-        "type": "Gacha",
-        "title": [
-			"【Rebellion Campaign】One Per Day Free 10-Draw Fate Weave🌙",
-            "『【新編】1日1回無料10連ガチャを開催💫』"
-        ],
-        "image": [
-            "imgs/exedra/gacha00/free.png",
-        ],
-        "column": 1,
-        "priority": 1,
-        "timers": [
-            {
-                name: "Perform a 10-draw 10 times to get a 5★ medal",
-                "start": "jan 28 2026, 12:00",
-                "end": "feb 28 2026, 11:59"
             },
         ]
     },
